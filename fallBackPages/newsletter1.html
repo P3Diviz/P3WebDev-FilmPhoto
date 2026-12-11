@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Newsletter Subscription — Live Demo</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/newsletterDemo.js" defer></script>
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+  </head>
+  <body class="demo-page">
+    <a class="visually-hidden skip" href="#main">Skip to main content</a>
+
+    <header class="topnav">
+      <h2 class="visually-hidden">Header</h2>
+      <div class="wrapper topnav__wrapper">
+        <a href="index.html" class="topnav__homelink hover-fade">
+          <img
+            src="/img/P3Web.svg"
+            alt="Mythos homepage"
+            class="topnav__logo"
+            width="128"
+            height="36"
+          />
+        </a>
+        <nav>
+          <ul class="topnav__links">
+            <li class="topnav__item">
+              <a href="" class="topnav__link">Discover</a>
+            </li>
+            <li class="topnav__item topnav__item--has-dropdown">
+              <button
+                class="topnav__link topnav__dropdown-trigger"
+                aria-expanded="false"
+                aria-haspopup="true"
+              >
+                JavaScript
+              </button>
+              <ul class="topnav__dropdown" role="menu">
+                <li role="none">
+                  <a
+                    href="javascript.html"
+                    class="topnav__dropdown-link"
+                    role="menuitem"
+                    >Contact Form Demo</a
+                  >
+                </li>
+                <li role="none">
+                  <a
+                    href="newsletter.html"
+                    class="topnav__dropdown-link topnav__dropdown-link--active"
+                    role="menuitem"
+                    >Newsletter Demo</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="topnav__item">
+              <a href="" class="topnav__link">Resources</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="demo-main">
+      <!-- Title bar -->
+      <div class="demo-titlebar">
+        <div class="demo-titlebar__inner">
+          <span class="demo-titlebar__label">Unit 6 · C1 &amp; C2</span>
+          <h1 class="demo-titlebar__title">
+            JavaScript Newsletter Subscription — Live Demo
+          </h1>
+          <p class="demo-titlebar__sub">
+            Fill in the form to see the flowchart and code respond in real time.
+          </p>
+        </div>
+        <button
+          class="demo-titlebar__reset"
+          id="btnReset"
+          type="button"
+          aria-label="Reset demo"
+        >
+          ↺ Reset
+        </button>
+      </div>
+
+      <!-- Top half: form LEFT + flowchart RIGHT -->
+      <div class="demo-top">
+        <!-- LEFT — Form -->
+        <section
+          class="demo-form-panel"
+          aria-label="Newsletter subscription demo"
+        >
+          <div class="demo-form-panel__inner">
+            <h2 class="demo-form-panel__title">Subscribe to Our Newsletter</h2>
+            <p class="demo-form-panel__sub">
+              Fill in the fields below to see the validation in action.
+            </p>
+
+            <form id="demoForm" class="demo-form" novalidate>
+              <div class="demo-form__group" id="group-name">
+                <label for="demoName" class="demo-form__label">
+                  Name
+                  <span class="demo-form__required" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="demoName"
+                  class="demo-form__input"
+                  placeholder="Enter your name"
+                  autocomplete="name"
+                />
+                <span
+                  class="demo-form__error"
+                  id="nameError"
+                  role="alert"
+                  aria-live="polite"
+                ></span>
+              </div>
+
+              <div class="demo-form__group" id="group-email">
+                <label for="demoEmail" class="demo-form__label">
+                  Email
+                  <span class="demo-form__required" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="demoEmail"
+                  class="demo-form__input"
+                  placeholder="Enter your email"
+                  autocomplete="email"
+                />
+                <span
+                  class="demo-form__error"
+                  id="emailError"
+                  role="alert"
+                  aria-live="polite"
+                ></span>
+              </div>
+
+              <div
+                class="demo-form__group demo-form__group--checkbox"
+                id="group-terms"
+              >
+                <label for="demoTerms" class="demo-form__label--checkbox">
+                  <input
+                    type="checkbox"
+                    id="demoTerms"
+                    class="demo-form__checkbox"
+                  />
+                  <span class="demo-form__checkbox-label">
+                    I agree to the
+                    <a href="" class="demo-form__terms-link"
+                      >Terms &amp; Conditions</a
+                    >
+                    <span class="demo-form__required" aria-hidden="true"
+                      >*</span
+                    >
+                  </span>
+                </label>
+                <span
+                  class="demo-form__error"
+                  id="termsError"
+                  role="alert"
+                  aria-live="polite"
+                ></span>
+              </div>
+
+              <button
+                type="button"
+                class="button primary demo-form__submit"
+                id="btnSubmit"
+              >
+                Subscribe
+              </button>
+              <p
+                class="demo-form__status"
+                id="formStatus"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
+          </div>
+        </section>
+
+        <!-- RIGHT — Flowchart -->
+        <section class="demo-flow" aria-label="Flowchart">
+          <h2 class="visually-hidden">Flowchart</h2>
+          <div class="demo-flow__scroll">
+            <!--
+              COORDINATE PLAN — single SVG viewBox="0 0 360 1020"
+              Centre x = 180. Shape width = 160 (x: 100–260). Diamond half-width = 80.
+              Right bypass column x = 300. Left fail column x = 50.
+
+              Row centres (y of shape midpoint):
+                START            36   rect y=20  h=32
+                Get name         90   rect y=72  h=36
+                name==?         150   diamond centre
+                name error      212   rect y=212 h=28  (+20 for YES label room)
+                flag1           260   rect y=260 h=28
+                Get email       318   rect y=300 h=36
+                email==?        378   diamond centre
+                email error     432   rect y=432 h=28  (+20 for YES label room)
+                flag2           480   rect y=480 h=28
+                Get terms       538   rect y=520 h=36
+                terms==?        598   diamond centre
+                terms error     652   rect y=652 h=28  (+20 for YES label room)
+                flag3           700   rect y=700 h=28
+                isValid==?      758   diamond centre
+                confirm()       828   rect y=813 h=30
+                alert()         893   rect y=878 h=30
+                END             974   rect y=958 h=32
+            -->
+            <svg
+              class="demo-flow__svg"
+              viewBox="0 0 360 1020"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <defs>
+                <marker
+                  id="arr"
+                  markerWidth="8"
+                  markerHeight="8"
+                  refX="7"
+                  refY="4"
+                  orient="auto"
+                >
+                  <polygon points="0 0, 8 4, 0 8" class="flow-arrowhead" />
+                </marker>
+              </defs>
+
+              <!-- ═══ LINES (behind shapes) ═══ -->
+
+              <!-- START → Get name -->
+              <line
+                x1="180"
+                y1="52"
+                x2="180"
+                y2="72"
+                class="flow-line"
+                marker-end="url(#arr)"
+              />
+
+              <!-- Get name → name==? -->
+              <line
+                x1="180"
+                y1="108"
+                x2="180"
+                y2="130"
+                class="flow-line"
+                marker-end="url(#arr)"
+              />
+
+              <!-- name==? YES ↓ → name error (extended for label clarity) -->
+              <line
+                x1="180"
+                y1="170"
+                x2="180"
+                y2="212"
+                class="flow-line"
+                marker-end="url(#arr)"
+                id="ln-name-yes"
+              />
+
+              <!-- name==? NO → right bypass → down → Get email left -->
+              <polyline
+                points="260,150 300,150 300,318 260,318"
+                class="flow-line"
+                marker-end="url(#arr)"
+                id="ln-name-no"
+              />
+
+              <!-- name error → flag1 -->
+              <line
+                x1="180"
+                y1="240"
+                x2="180"
+                y2="260"
+                class="flow-line"
+                marker-end="url(#arr)"
+              />
+
+              <!-- flag1 → Get email -->
+              <line
+                x1="180"
+                y1="288"
+                x2="180"
+                y2="300"
+                class="flow-line"
+                marker-end="url(#arr)"
+              />
+
+              <!-- Get email → email==? -->
+              <line
+                x1="180"
+                y1="336"
+                x2="180"
+                y2="358"
+                class="flow-line"
+                marker-end="url(#arr)"
+              />
+
+              <!-- email==? YES ↓ → email error (extended for label clarity) -->
+              <line
+                x1="180"
+                y1="398"
+                x2="180"
+                y2="432"
+                class="flow-line"
+                marker-end="url(#arr)"
+                id="ln-email-yes"
+              />
+
+              <!-- email==? NO → right bypass → down → Get terms left -->
+              <polyline
+                points="260,378 300,378 300,538 260,538"
+                class="flow-line"
+                marker-end="url(#arr)"
+                id="ln-email-no"
+              />
+
+              <!-- email error → flag2 -->
+              <line
+                x1="180"
+                y1="460"
+                x2="180"
+                y2="480"
+                class="flow-line"
+                marker-end="url(#arr)"
+              />
+
+              <!-- flag2 → Get terms -->
+              <line
+                x1="180"
+                y1="508"
+                x2="180"
+                y2="520"
+                class="flow-line"
+                marker-end="url(#arr)"
+              />
+
+              <!-- Get terms → terms==? -->
+              <line
+                x1="180"
+                y1="556"
+                x2="180"
+                y2="578"
+                class="flow-line"
+                marker-end="url(#arr)"
+              />
+
+              <!-- terms==? YES ↓ → terms error (extended for label clarity) -->
+              <line
+                x1="180"
+                y1="618"
+                x2="180"
+                y2="652"
+                class="flow-line"
+                marker-end="url(#arr)"
+                id="ln-terms-yes"
+              />
+
+              <!-- terms==? NO → right bypass → down → isValid==? right -->
+              <polyline
+                points="260,598 300,598 300,758 260,758"
+                class="flow-line"
+                marker-end="url(#arr)"
+                id="ln-terms-no"
+              />
+
+              <!-- terms error → flag3 -->
+              <line
+                x1="180"
+                y1="680"
+                x2="180"
+                y2="700"
+                class="flow-line"
+                marker-end="url(#arr)"
+              />
+
+              <!-- flag3 → isValid==? -->
+              <line
+                x1="180"
+                y1="728"
+                x2="180"
+                y2="738"
+                class="flow-line"
+                marker-end="url(#arr)"
+              />
+
+              <!-- isValid==? YES ↓ → confirm() -->
+              <line
+                x1="180"
+                y1="778"
+                x2="180"
+                y2="813"
+                class="flow-line"
+                marker-end="url(#arr)"
+                id="ln-valid-yes"
+              />
+
+              <!-- isValid==? NO → left bypass → END -->
+              <polyline
+                points="100,758 50,758 50,990 130,990"
+                class="flow-line"
+                marker-end="url(#arr)"
+                id="ln-valid-no"
+              />
+
+              <!-- confirm() → alert() -->
+              <line
+                x1="180"
+                y1="843"
+                x2="180"
+                y2="878"
+                class="flow-line"
+                marker-end="url(#arr)"
+              />
+
+              <!-- alert() → END -->
+              <line
+                x1="180"
+                y1="908"
+                x2="180"
+                y2="974"
+                class="flow-line"
+                marker-end="url(#arr)"
+              />
+
+              <!-- ═══ SHAPES (above lines) ═══ -->
+
+              <!-- START terminal -->
+              <rect
+                x="130"
+                y="20"
+                width="100"
+                height="32"
+                rx="16"
+                class="flow-shape flow-shape--terminal"
+                id="shape-start"
+              />
+              <text x="180" y="41" class="flow-text flow-text--bold">
+                START
+              </text>
+
+              <!-- Get name -->
+              <rect
+                x="100"
+                y="72"
+                width="160"
+                height="36"
+                class="flow-shape flow-shape--process"
+                id="shape-get-name"
+              />
+              <text x="180" y="88" class="flow-text flow-text--small">
+                Get name field value
+              </text>
+              <text
+                x="180"
+                y="102"
+                class="flow-text flow-text--tiny flow-text--mono"
+              >
+                getElementById("name").value
+              </text>
+
+              <!-- name === "" diamond -->
+              <polygon
+                points="180,130 260,150 180,170 100,150"
+                class="flow-shape flow-shape--decision"
+                id="shape-check-name"
+              />
+              <text
+                x="180"
+                y="154"
+                class="flow-text flow-text--small flow-text--mono"
+              >
+                name === ""?
+              </text>
+              <text x="174" y="193" class="flow-label">YES</text>
+              <text x="264" y="147" class="flow-label">NO</text>
+
+              <!-- name error -->
+              <rect
+                x="100"
+                y="212"
+                width="160"
+                height="28"
+                class="flow-shape flow-shape--process flow-shape--error"
+                id="shape-name-err"
+              />
+              <text x="180" y="230" class="flow-text flow-text--small">
+                Show name error message
+              </text>
+
+              <!-- isValid = false #1 -->
+              <rect
+                x="100"
+                y="260"
+                width="160"
+                height="28"
+                class="flow-shape flow-shape--process flow-shape--flag"
+                id="shape-flag1"
+              />
+              <text
+                x="180"
+                y="278"
+                class="flow-text flow-text--small flow-text--mono"
+              >
+                isValid = false
+              </text>
+
+              <!-- Get email -->
+              <rect
+                x="100"
+                y="300"
+                width="160"
+                height="36"
+                class="flow-shape flow-shape--process"
+                id="shape-get-email"
+              />
+              <text x="180" y="316" class="flow-text flow-text--small">
+                Get email field value
+              </text>
+              <text
+                x="180"
+                y="330"
+                class="flow-text flow-text--tiny flow-text--mono"
+              >
+                getElementById("email").value
+              </text>
+
+              <!-- email === "" diamond -->
+              <polygon
+                points="180,358 260,378 180,398 100,378"
+                class="flow-shape flow-shape--decision"
+                id="shape-check-email"
+              />
+              <text
+                x="180"
+                y="382"
+                class="flow-text flow-text--small flow-text--mono"
+              >
+                email === ""?
+              </text>
+              <text x="174" y="417" class="flow-label">YES</text>
+              <text x="264" y="375" class="flow-label">NO</text>
+
+              <!-- email error -->
+              <rect
+                x="100"
+                y="432"
+                width="160"
+                height="28"
+                class="flow-shape flow-shape--process flow-shape--error"
+                id="shape-email-err"
+              />
+              <text x="180" y="450" class="flow-text flow-text--small">
+                Show email error message
+              </text>
+
+              <!-- isValid = false #2 -->
+              <rect
+                x="100"
+                y="480"
+                width="160"
+                height="28"
+                class="flow-shape flow-shape--process flow-shape--flag"
+                id="shape-flag2"
+              />
+              <text
+                x="180"
+                y="498"
+                class="flow-text flow-text--small flow-text--mono"
+              >
+                isValid = false
+              </text>
+
+              <!-- Get terms (checkbox) -->
+              <rect
+                x="100"
+                y="520"
+                width="160"
+                height="36"
+                class="flow-shape flow-shape--process"
+                id="shape-get-terms"
+              />
+              <text x="180" y="536" class="flow-text flow-text--small">
+                Get terms checkbox state
+              </text>
+              <text
+                x="180"
+                y="550"
+                class="flow-text flow-text--tiny flow-text--mono"
+              >
+                getElementById("terms").checked
+              </text>
+
+              <!-- terms === false diamond -->
+              <polygon
+                points="180,578 260,598 180,618 100,598"
+                class="flow-shape flow-shape--decision"
+                id="shape-check-terms"
+              />
+              <text
+                x="180"
+                y="598"
+                class="flow-text flow-text--small flow-text--mono"
+              >
+                terms === false?
+              </text>
+              <text x="174" y="637" class="flow-label">YES</text>
+              <text x="264" y="595" class="flow-label">NO</text>
+
+              <!-- terms error -->
+              <rect
+                x="100"
+                y="652"
+                width="160"
+                height="28"
+                class="flow-shape flow-shape--process flow-shape--error"
+                id="shape-terms-err"
+              />
+              <text x="180" y="670" class="flow-text flow-text--small">
+                Show terms error message
+              </text>
+
+              <!-- isValid = false #3 -->
+              <rect
+                x="100"
+                y="700"
+                width="160"
+                height="28"
+                class="flow-shape flow-shape--process flow-shape--flag"
+                id="shape-flag3"
+              />
+              <text
+                x="180"
+                y="718"
+                class="flow-text flow-text--small flow-text--mono"
+              >
+                isValid = false
+              </text>
+
+              <!-- isValid === true? diamond -->
+              <polygon
+                points="180,738 260,758 180,778 100,758"
+                class="flow-shape flow-shape--decision"
+                id="shape-check-valid"
+              />
+              <text
+                x="180"
+                y="762"
+                class="flow-text flow-text--small flow-text--mono"
+              >
+                isValid === true?
+              </text>
+              <text x="184" y="793" class="flow-label">YES</text>
+              <text x="90" y="755" class="flow-label flow-label--right">
+                NO
+              </text>
+
+              <!-- confirm() predefined process -->
+              <rect
+                x="100"
+                y="813"
+                width="160"
+                height="30"
+                class="flow-shape flow-shape--predef"
+                id="shape-confirm"
+              />
+              <rect
+                x="100"
+                y="813"
+                width="5"
+                height="30"
+                class="flow-predef-bar"
+              />
+              <rect
+                x="255"
+                y="813"
+                width="5"
+                height="30"
+                class="flow-predef-bar"
+              />
+              <text
+                x="180"
+                y="828"
+                class="flow-text flow-text--small flow-text--mono"
+              >
+                confirm()
+              </text>
+              <text x="180" y="840" class="flow-text flow-text--tiny">
+                Ask user to confirm subscription
+              </text>
+
+              <!-- alert() predefined process -->
+              <rect
+                x="100"
+                y="878"
+                width="160"
+                height="30"
+                class="flow-shape flow-shape--predef"
+                id="shape-alert"
+              />
+              <rect
+                x="100"
+                y="878"
+                width="5"
+                height="30"
+                class="flow-predef-bar"
+              />
+              <rect
+                x="255"
+                y="878"
+                width="5"
+                height="30"
+                class="flow-predef-bar"
+              />
+              <text
+                x="180"
+                y="893"
+                class="flow-text flow-text--small flow-text--mono"
+              >
+                alert()
+              </text>
+              <text x="180" y="905" class="flow-text flow-text--tiny">
+                Show success message
+              </text>
+
+              <!-- END terminal -->
+              <rect
+                x="130"
+                y="958"
+                width="100"
+                height="32"
+                rx="16"
+                class="flow-shape flow-shape--terminal"
+                id="shape-end"
+              />
+              <text x="180" y="979" class="flow-text flow-text--bold">END</text>
+            </svg>
+          </div>
+        </section>
+      </div>
+      <!-- /demo-top -->
+
+      <!-- Bottom half -->
+      <div class="demo-bottom">
+        <section class="demo-explain" aria-label="Code explanation">
+          <div class="demo-explain__header">
+            <span class="demo-explain__icon" aria-hidden="true">💡</span>
+            <h2 class="demo-explain__title">What is happening?</h2>
+          </div>
+          <div class="demo-explain__body" id="explainBody">
+            <p class="demo-explain__idle">
+              Start filling in the form above — this panel will explain what the
+              JavaScript is doing at each step.
+            </p>
+          </div>
+        </section>
+
+        <section class="demo-code" aria-label="Live code">
+          <div class="demo-code__header">
+            <span
+              class="demo-code__dot demo-code__dot--red"
+              aria-hidden="true"
+            ></span>
+            <span
+              class="demo-code__dot demo-code__dot--amber"
+              aria-hidden="true"
+            ></span>
+            <span
+              class="demo-code__dot demo-code__dot--green"
+              aria-hidden="true"
+            ></span>
+            <span class="demo-code__filename">newsletter-script.js</span>
+          </div>
+          <pre
+            class="demo-code__pre"
+            id="codeDisplay"
+            aria-live="polite"
+            aria-label="Code being executed"
+          ></pre>
+        </section>
+      </div>
+    </main>
+    <script>
+      // ── Dropdown toggle (click/keyboard) ─────────────────────
+      document.querySelectorAll('.topnav__dropdown-trigger').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const expanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!expanded));
+        });
+        btn
+          .closest('.topnav__item--has-dropdown')
+          .addEventListener('focusout', (e) => {
+            if (
+              !btn
+                .closest('.topnav__item--has-dropdown')
+                .contains(e.relatedTarget)
+            ) {
+              btn.setAttribute('aria-expanded', 'false');
+            }
+          });
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          document
+            .querySelectorAll('.topnav__dropdown-trigger')
+            .forEach((btn) => btn.setAttribute('aria-expanded', 'false'));
+        }
+      });
+    </script>
+  </body>
+</html>

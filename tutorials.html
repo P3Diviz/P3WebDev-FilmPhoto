@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tutorials | P3WebDev</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/script.js" defer></script>
+    <script src="/tutorials.js" defer></script>
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+  </head>
+  <body>
+    <a class="visually-hidden skip" href="#main">Skip to main content</a>
+
+    <header class="topnav">
+      <h2 class="visually-hidden">Header</h2>
+      <div class="wrapper topnav__wrapper">
+        <a href="index.html" class="topnav__homelink hover-fade">
+          <img
+            src="/img/P3Web.svg"
+            alt="P3Web homepage"
+            class="topnav__logo"
+            width="128"
+            height="36"
+          />
+        </a>
+
+        <nav>
+          <ul class="topnav__links">
+            <li class="topnav__item">
+              <a href="design.html" class="topnav__link topnav__link--active"
+                >Design</a
+              >
+            </li>
+            <li class="topnav__item">
+              <a href="tutorials.html" class="topnav__link">Tutorials</a>
+            </li>
+            <li class="topnav__item topnav__item--has-dropdown">
+              <button
+                class="topnav__link topnav__dropdown-trigger"
+                aria-expanded="false"
+                aria-haspopup="true"
+              >
+                JavaScript
+              </button>
+              <ul class="topnav__dropdown" role="menu">
+                <li role="none">
+                  <a
+                    href="javascript.html"
+                    class="topnav__dropdown-link"
+                    role="menuitem"
+                    >Contact Form Demo</a
+                  >
+                </li>
+                <li role="none">
+                  <a
+                    href="newsletter.html"
+                    class="topnav__dropdown-link"
+                    role="menuitem"
+                    >Subscription Demo</a
+                  >
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ── Page hero ───────────────────────────────────────────── -->
+      <section class="tut-hero">
+        <div class="wrapper tut-hero__wrapper">
+          <h1 class="tut-hero__title">Tutorial Videos</h1>
+          <p class="tut-hero__description large">
+            Step-by-step video guides to help you build real websites. Work
+            through each lesson at your own pace.
+          </p>
+        </div>
+      </section>
+
+      <!-- ── Video player section ────────────────────────────────── -->
+      <section class="tut-player-section">
+        <div class="wrapper tut-player-section__wrapper">
+          <!-- Player + playlist grid -->
+          <div class="tut-layout" id="tutLayout">
+            <!-- ── Left: video player ─────────────────────────── -->
+            <div class="tut-player" id="tutPlayer">
+              <!-- Embed target — JS swaps the src -->
+              <div class="tut-player__embed-wrap" id="tutEmbedWrap">
+                <iframe
+                  id="tutIframe"
+                  class="tut-player__iframe"
+                  src=""
+                  title="Tutorial video player"
+                  frameborder="0"
+                  allow="
+                    accelerometer;
+                    autoplay;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  allowfullscreen
+                ></iframe>
+
+                <!-- Coming-soon overlay shown when no video is available -->
+                <div
+                  class="tut-player__coming-soon"
+                  id="tutComingSoon"
+                  aria-hidden="true"
+                >
+                  <svg
+                    class="tut-player__cs-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                    width="56"
+                    height="56"
+                  >
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="10"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                    />
+                    <polygon points="10,8 17,12 10,16" fill="currentColor" />
+                  </svg>
+                  <p class="tut-player__cs-text">Video coming soon</p>
+                </div>
+              </div>
+
+              <!-- Video meta below player -->
+              <div class="tut-player__meta">
+                <p class="tut-player__number" id="tutVideoNumber">Lesson 1</p>
+                <h2 class="tut-player__title" id="tutVideoTitle">
+                  Getting Started
+                </h2>
+                <p class="tut-player__desc" id="tutVideoDesc">
+                  Select a lesson from the playlist to begin.
+                </p>
+              </div>
+            </div>
+
+            <!-- ── Right: scrollable playlist ────────────────── -->
+            <aside
+              class="tut-playlist"
+              aria-label="Video playlist"
+              id="tutPlaylist"
+            >
+              <div class="tut-playlist__header">
+                <h2 class="tut-playlist__heading">Course Lessons</h2>
+                <p class="tut-playlist__count" id="tutCount"></p>
+              </div>
+
+              <!-- JS renders playlist items here -->
+              <ul
+                class="tut-playlist__list"
+                id="tutPlaylistList"
+                role="list"
+              ></ul>
+            </aside>
+          </div>
+          <!-- /tut-layout -->
+        </div>
+      </section>
+
+      <!-- ── Gradient banner ────────────────────────────────────── -->
+      <section class="fw-cta fullwidth-global">
+        <div class="wrapper fw-cta__wrapper fullwidth-global__wrapper">
+          <h2 class="fw-cta__title fullwidth-global__title">
+            Learn at your own pace, build at your own pace.
+          </h2>
+          <p class="fw-cta__description fullwidth-global__description large">
+            Each lesson is here whenever you need it. Rewatch, revisit, and
+            reinforce your skills as many times as it takes.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <h2 class="visually-hidden">Footer</h2>
+
+      <div class="wrapper footer__wrapper">
+        <div class="footer__top">
+          <a href="/" class="footer__homelink hover-fade">
+            <img
+              src="/img/P3Web-dark.svg"
+              alt="P3Web homepage"
+              class="footer__logo"
+              width="128"
+              height="36"
+            />
+          </a>
+          <p class="footer__copyright">© 2026 Paul Davies</p>
+        </div>
+
+        <div class="footer__column">
+          <h3 class="footer__title">w3schools</h3>
+          <ul class="footer__links">
+            <li class="footer__item">
+              <a
+                href="https://www.w3schools.com/html/default.asp"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >HTML</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                href="https://www.w3schools.com/css/default.asp"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >CSS</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                href="https://www.w3schools.com/js/default.asp"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >JavaScript</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h3 class="footer__title">Support</h3>
+          <ul class="footer__links">
+            <li class="footer__item">
+              <a
+                href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >CSS Flexbox Guide</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                href="https://css-tricks.com/layoutit-grid-learning-css-grid-visually-with-a-generator/"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >CSS Grid Guide</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                href="https://gwfh.mranftl.com/fonts"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Web Fonts Helper</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h3 class="footer__title">Follow</h3>
+          <ul class="footer__links">
+            <li class="footer__item">
+              <a href="" class="footer__link">
+                <svg
+                  class="footer__social-svg"
+                  width="18"
+                  height="15"
+                  viewBox="0 0 18 15"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <title>Twitter</title>
+                  <path
+                    class="footer__social-path"
+                    d="M16.15 3.73782C16.161 3.90199 16.161 4.06617 16.161 4.23034C16.1711 5.64805 15.9064 7.05367 15.3823 8.36548C14.8582 9.67728 14.0852 10.8691 13.1082 11.8716C12.1311 12.8741 10.9696 13.6673 9.69111 14.205C8.41262 14.7428 7.0427 15.0144 5.661 15.004C3.65353 15.0073 1.68781 14.4159 0 13.3007C0.295849 13.3343 0.593357 13.35 0.891 13.3479C2.55139 13.3523 4.1648 12.7826 5.471 11.7308C4.70146 11.7158 3.95566 11.4549 3.33746 10.9844C2.71925 10.514 2.25942 9.85741 2.022 9.10618C2.25356 9.14375 2.48756 9.1633 2.722 9.16467C3.04967 9.1636 3.37591 9.12016 3.693 9.03538C2.85688 8.86273 2.10486 8.39823 1.56485 7.72087C1.02484 7.04351 0.730185 6.19512 0.731 5.32001V5.27282C1.24256 5.56603 1.81446 5.73093 2.4 5.75404C1.61708 5.21812 1.06298 4.39587 0.850752 3.45506C0.638529 2.51426 0.784186 1.52582 1.258 0.691448C2.1847 1.86169 3.34078 2.81899 4.65125 3.5013C5.96173 4.1836 7.39735 4.57566 8.865 4.65205C8.80593 4.36698 8.77544 4.07646 8.774 3.78502C8.77483 3.02581 8.9979 2.28436 9.41431 1.65678C9.83072 1.0292 10.4213 0.544445 11.1094 0.265342C11.7975 -0.0137609 12.5515 -0.0743375 13.2735 0.091469C13.9956 0.257275 14.6525 0.641819 15.159 1.19525C15.985 1.03191 16.7772 0.72257 17.5 0.281022C17.2249 1.15578 16.6482 1.89749 15.878 2.36701C16.6098 2.28116 17.325 2.08369 18 1.78113C17.495 2.53547 16.8695 3.19698 16.15 3.73782Z"
+                  />
+                </svg>
+                Twitter
+              </a>
+            </li>
+            <li class="footer__item">
+              <a href="" class="footer__link">
+                <svg
+                  class="footer__social-svg"
+                  width="18"
+                  height="13"
+                  viewBox="0 0 18 13"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <title>YouTube</title>
+                  <path
+                    class="footer__social-path"
+                    d="M17.6231 1.9839C17.5211 1.60129 17.3205 1.25214 17.0413 0.971361C16.7621 0.690583 16.4141 0.488007 16.0321 0.383898C13.6987 0.102738 11.3492 -0.0242012 8.9991 0.00390058C6.64931 -0.0244889 4.30022 0.102117 1.9671 0.382898C1.58506 0.487007 1.23705 0.689576 0.957851 0.970354C0.678652 1.25113 0.47805 1.60028 0.376098 1.9829C-0.125366 4.86827 -0.125366 7.81852 0.376098 10.7039C0.47818 11.0839 0.679076 11.4301 0.958355 11.7073C1.23763 11.9844 1.58533 12.1827 1.9661 12.2819C4.29922 12.5627 6.64831 12.6893 8.9981 12.6609C11.3479 12.6893 13.697 12.5627 16.0301 12.2819C16.4114 12.1832 16.7597 11.9851 17.0396 11.7079C17.3194 11.4307 17.5208 11.0843 17.6231 10.7039C18.1246 7.81853 18.1246 4.86827 17.6231 1.9829V1.9839ZM7.1581 9.0209V3.6689L11.8581 6.3449L7.1581 9.0209Z"
+                  />
+                </svg>
+                YouTube
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h3 class="footer__title">Resources</h3>
+          <ul class="footer__links">
+            <li class="footer__item">
+              <a
+                href="https://www.accessibility-developer-guide.com/"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Accessibility Guide</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                href="https://coolors.co/contrast-checker/000000-ea0c0c"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Colour Contrast Checker</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                href="https://color.adobe.com/create/color-wheel"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Colour Wheel</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                href="https://app.netlify.com/"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Publish Your Site</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Dropdown JS (same pattern as index.html) -->
+    <script>
+      document.querySelectorAll('.topnav__dropdown-trigger').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const expanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!expanded));
+        });
+        btn
+          .closest('.topnav__item--has-dropdown')
+          .addEventListener('focusout', (e) => {
+            if (
+              !btn
+                .closest('.topnav__item--has-dropdown')
+                .contains(e.relatedTarget)
+            ) {
+              btn.setAttribute('aria-expanded', 'false');
+            }
+          });
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          document
+            .querySelectorAll('.topnav__dropdown-trigger')
+            .forEach((btn) => btn.setAttribute('aria-expanded', 'false'));
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,1949 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design Stage | P3WebDev</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/script.js" defer></script>
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+  </head>
+  <body>
+    <a class="visually-hidden skip" href="#main">Skip to main content</a>
+
+    <header class="topnav">
+      <h2 class="visually-hidden">Header</h2>
+      <div class="wrapper topnav__wrapper">
+        <a href="index.html" class="topnav__homelink hover-fade">
+          <img
+            src="/img/P3Web.svg"
+            alt="P3Web homepage"
+            class="topnav__logo"
+            width="128"
+            height="36"
+          />
+        </a>
+
+        <nav>
+          <ul class="topnav__links">
+            <li class="topnav__item">
+              <a href="design.html" class="topnav__link topnav__link--active"
+                >Design</a
+              >
+            </li>
+            <li class="topnav__item">
+              <a href="tutorials.html" class="topnav__link">Tutorials</a>
+            </li>
+            <li class="topnav__item topnav__item--has-dropdown">
+              <button
+                class="topnav__link topnav__dropdown-trigger"
+                aria-expanded="false"
+                aria-haspopup="true"
+              >
+                JavaScript
+              </button>
+              <ul class="topnav__dropdown" role="menu">
+                <li role="none">
+                  <a
+                    href="javascript.html"
+                    class="topnav__dropdown-link"
+                    role="menuitem"
+                    >Contact Form Demo</a
+                  >
+                </li>
+                <li role="none">
+                  <a
+                    href="newsletter.html"
+                    class="topnav__dropdown-link"
+                    role="menuitem"
+                    >Subscription Demo</a
+                  >
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="dsgn-hero">
+        <div class="wrapper dsgn-hero__wrapper">
+          <div class="dsgn-hero__text">
+            <h1 class="dsgn-hero__title">The Design Stage</h1>
+            <p class="dsgn-hero__description large">
+              Before a single line of code is written, great websites start on
+              paper. Learn how to plan, map, and wireframe your site so your
+              build is confident, considered, and client-ready.
+            </p>
+          </div>
+          <!-- Decorative grid sketch illustration -->
+          <div class="dsgn-hero__graphic" aria-hidden="true">
+            <svg
+              class="dsgn-hero__svg"
+              viewBox="0 0 420 280"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <!-- Outer browser chrome -->
+              <rect
+                x="10"
+                y="10"
+                width="400"
+                height="260"
+                rx="10"
+                stroke="white"
+                stroke-opacity="0.25"
+                stroke-width="1.5"
+              />
+              <!-- Browser bar -->
+              <rect
+                x="10"
+                y="10"
+                width="400"
+                height="36"
+                rx="10"
+                fill="white"
+                fill-opacity="0.08"
+              />
+              <circle cx="34" cy="28" r="5" fill="white" fill-opacity="0.3" />
+              <circle cx="52" cy="28" r="5" fill="white" fill-opacity="0.3" />
+              <circle cx="70" cy="28" r="5" fill="white" fill-opacity="0.3" />
+              <rect
+                x="90"
+                y="21"
+                width="240"
+                height="14"
+                rx="7"
+                fill="white"
+                fill-opacity="0.1"
+              />
+              <!-- Nav bar sketch -->
+              <rect
+                x="10"
+                y="46"
+                width="400"
+                height="30"
+                fill="white"
+                fill-opacity="0.06"
+              />
+              <rect
+                x="30"
+                y="56"
+                width="40"
+                height="10"
+                rx="3"
+                fill="white"
+                fill-opacity="0.25"
+              />
+              <rect
+                x="90"
+                y="56"
+                width="30"
+                height="10"
+                rx="3"
+                fill="white"
+                fill-opacity="0.15"
+              />
+              <rect
+                x="135"
+                y="56"
+                width="30"
+                height="10"
+                rx="3"
+                fill="white"
+                fill-opacity="0.15"
+              />
+              <rect
+                x="180"
+                y="56"
+                width="30"
+                height="10"
+                rx="3"
+                fill="white"
+                fill-opacity="0.15"
+              />
+              <rect
+                x="340"
+                y="53"
+                width="50"
+                height="16"
+                rx="8"
+                fill="white"
+                fill-opacity="0.2"
+              />
+              <!-- Hero block sketch -->
+              <rect
+                x="20"
+                y="88"
+                width="220"
+                height="14"
+                rx="3"
+                fill="white"
+                fill-opacity="0.35"
+              />
+              <rect
+                x="20"
+                y="108"
+                width="180"
+                height="8"
+                rx="3"
+                fill="white"
+                fill-opacity="0.18"
+              />
+              <rect
+                x="20"
+                y="122"
+                width="200"
+                height="8"
+                rx="3"
+                fill="white"
+                fill-opacity="0.18"
+              />
+              <rect
+                x="20"
+                y="136"
+                width="160"
+                height="8"
+                rx="3"
+                fill="white"
+                fill-opacity="0.18"
+              />
+              <rect
+                x="20"
+                y="156"
+                width="60"
+                height="20"
+                rx="10"
+                fill="none"
+                stroke="white"
+                stroke-opacity="0.4"
+                stroke-width="1.5"
+              />
+              <rect
+                x="92"
+                y="156"
+                width="60"
+                height="20"
+                rx="10"
+                fill="white"
+                fill-opacity="0.15"
+              />
+              <!-- Image placeholder block -->
+              <rect
+                x="270"
+                y="82"
+                width="130"
+                height="105"
+                rx="6"
+                fill="white"
+                fill-opacity="0.07"
+                stroke="white"
+                stroke-opacity="0.2"
+                stroke-width="1"
+                stroke-dasharray="5 3"
+              />
+              <line
+                x1="270"
+                y1="82"
+                x2="400"
+                y2="187"
+                stroke="white"
+                stroke-opacity="0.1"
+                stroke-width="1"
+              />
+              <line
+                x1="400"
+                y1="82"
+                x2="270"
+                y2="187"
+                stroke="white"
+                stroke-opacity="0.1"
+                stroke-width="1"
+              />
+              <!-- Cards row -->
+              <rect
+                x="20"
+                y="204"
+                width="115"
+                height="52"
+                rx="6"
+                fill="white"
+                fill-opacity="0.07"
+                stroke="white"
+                stroke-opacity="0.18"
+                stroke-width="1"
+              />
+              <rect
+                x="152"
+                y="204"
+                width="115"
+                height="52"
+                rx="6"
+                fill="white"
+                fill-opacity="0.07"
+                stroke="white"
+                stroke-opacity="0.18"
+                stroke-width="1"
+              />
+              <rect
+                x="284"
+                y="204"
+                width="116"
+                height="52"
+                rx="6"
+                fill="white"
+                fill-opacity="0.07"
+                stroke="white"
+                stroke-opacity="0.18"
+                stroke-width="1"
+              />
+              <rect
+                x="30"
+                y="214"
+                width="60"
+                height="7"
+                rx="3"
+                fill="white"
+                fill-opacity="0.25"
+              />
+              <rect
+                x="30"
+                y="227"
+                width="80"
+                height="5"
+                rx="2"
+                fill="white"
+                fill-opacity="0.12"
+              />
+              <rect
+                x="30"
+                y="237"
+                width="70"
+                height="5"
+                rx="2"
+                fill="white"
+                fill-opacity="0.12"
+              />
+              <rect
+                x="162"
+                y="214"
+                width="60"
+                height="7"
+                rx="3"
+                fill="white"
+                fill-opacity="0.25"
+              />
+              <rect
+                x="162"
+                y="227"
+                width="80"
+                height="5"
+                rx="2"
+                fill="white"
+                fill-opacity="0.12"
+              />
+              <rect
+                x="162"
+                y="237"
+                width="70"
+                height="5"
+                rx="2"
+                fill="white"
+                fill-opacity="0.12"
+              />
+              <rect
+                x="294"
+                y="214"
+                width="60"
+                height="7"
+                rx="3"
+                fill="white"
+                fill-opacity="0.25"
+              />
+              <rect
+                x="294"
+                y="227"
+                width="80"
+                height="5"
+                rx="2"
+                fill="white"
+                fill-opacity="0.12"
+              />
+              <rect
+                x="294"
+                y="237"
+                width="70"
+                height="5"
+                rx="2"
+                fill="white"
+                fill-opacity="0.12"
+              />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="dsgn-intro">
+        <h2 class="visually-hidden">Why the design stage matters</h2>
+        <div class="wrapper dsgn-intro__wrapper">
+          <div class="dsgn-intro__item">
+            <!-- Clipboard / plan icon -->
+            <svg
+              class="dsgn-intro__icon"
+              viewBox="0 0 48 48"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+              width="48"
+              height="48"
+            >
+              <rect
+                x="2"
+                y="2"
+                width="44"
+                height="44"
+                rx="10"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.1"
+              />
+              <!-- Clipboard board -->
+              <rect
+                x="12"
+                y="10"
+                width="24"
+                height="30"
+                rx="3"
+                stroke="hsl(232,58%,55%)"
+                stroke-width="1.8"
+                fill="none"
+              />
+              <!-- Clipboard clip at top -->
+              <rect
+                x="19"
+                y="7"
+                width="10"
+                height="6"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.5"
+                stroke="hsl(232,58%,55%)"
+                stroke-width="1.4"
+              />
+              <!-- Checklist lines -->
+              <line
+                x1="18"
+                y1="21"
+                x2="30"
+                y2="21"
+                stroke="hsl(232,58%,55%)"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+              <line
+                x1="18"
+                y1="27"
+                x2="30"
+                y2="27"
+                stroke="hsl(232,58%,55%)"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+              <line
+                x1="18"
+                y1="33"
+                x2="26"
+                y2="33"
+                stroke="hsl(232,58%,55%)"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+              <!-- Tick on first line -->
+              <polyline
+                points="14,20 16,22 18,18"
+                stroke="hsl(180,100%,37%)"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <h3 class="dsgn-intro__title">Plan Before You Build</h3>
+            <p class="dsgn-intro__description">
+              Jumping straight into code without a plan leads to rework, wasted
+              time, and sites that miss the brief. The design stage gives you a
+              clear roadmap so every decision has a reason behind it.
+            </p>
+          </div>
+
+          <div class="dsgn-intro__item">
+            <!-- Sitemap / nodes icon -->
+            <svg
+              class="dsgn-intro__icon"
+              viewBox="0 0 48 48"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+              width="48"
+              height="48"
+            >
+              <rect
+                x="2"
+                y="2"
+                width="44"
+                height="44"
+                rx="10"
+                fill="hsl(180,100%,42%)"
+                fill-opacity="0.12"
+              />
+              <rect
+                x="19"
+                y="8"
+                width="10"
+                height="8"
+                rx="2"
+                stroke="hsl(180,100%,37%)"
+                stroke-width="1.8"
+              />
+              <rect
+                x="8"
+                y="32"
+                width="10"
+                height="8"
+                rx="2"
+                stroke="hsl(180,100%,37%)"
+                stroke-width="1.8"
+              />
+              <rect
+                x="19"
+                y="32"
+                width="10"
+                height="8"
+                rx="2"
+                stroke="hsl(180,100%,37%)"
+                stroke-width="1.8"
+              />
+              <rect
+                x="30"
+                y="32"
+                width="10"
+                height="8"
+                rx="2"
+                stroke="hsl(180,100%,37%)"
+                stroke-width="1.8"
+              />
+              <line
+                x1="24"
+                y1="16"
+                x2="24"
+                y2="24"
+                stroke="hsl(180,100%,37%)"
+                stroke-width="1.8"
+              />
+              <line
+                x1="13"
+                y1="24"
+                x2="35"
+                y2="24"
+                stroke="hsl(180,100%,37%)"
+                stroke-width="1.8"
+              />
+              <line
+                x1="13"
+                y1="24"
+                x2="13"
+                y2="32"
+                stroke="hsl(180,100%,37%)"
+                stroke-width="1.8"
+              />
+              <line
+                x1="24"
+                y1="24"
+                x2="24"
+                y2="32"
+                stroke="hsl(180,100%,37%)"
+                stroke-width="1.8"
+              />
+              <line
+                x1="35"
+                y1="24"
+                x2="35"
+                y2="32"
+                stroke="hsl(180,100%,37%)"
+                stroke-width="1.8"
+              />
+            </svg>
+            <h3 class="dsgn-intro__title">Map the Structure</h3>
+            <p class="dsgn-intro__description">
+              A site map shows every page and how they connect before anything
+              exists. It helps you spot missing pages, redundant routes, and
+              navigation problems — all while changes cost nothing to make.
+            </p>
+          </div>
+
+          <div class="dsgn-intro__item">
+            <!-- Wireframe / layout icon -->
+            <svg
+              class="dsgn-intro__icon"
+              viewBox="0 0 48 48"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+              width="48"
+              height="48"
+            >
+              <rect
+                x="2"
+                y="2"
+                width="44"
+                height="44"
+                rx="10"
+                fill="hsl(320,85%,41%)"
+                fill-opacity="0.1"
+              />
+              <rect
+                x="10"
+                y="10"
+                width="28"
+                height="5"
+                rx="2"
+                stroke="hsl(320,85%,41%)"
+                stroke-width="1.8"
+              />
+              <rect
+                x="10"
+                y="20"
+                width="12"
+                height="18"
+                rx="2"
+                stroke="hsl(320,85%,41%)"
+                stroke-width="1.8"
+              />
+              <rect
+                x="26"
+                y="20"
+                width="12"
+                height="8"
+                rx="2"
+                stroke="hsl(320,85%,41%)"
+                stroke-width="1.8"
+              />
+              <rect
+                x="26"
+                y="32"
+                width="12"
+                height="6"
+                rx="2"
+                stroke="hsl(320,85%,41%)"
+                stroke-width="1.8"
+              />
+            </svg>
+            <h3 class="dsgn-intro__title">Sketch the Layout</h3>
+            <p class="dsgn-intro__description">
+              Wireframes are low-fidelity sketches of each page — boxes and
+              lines that represent content without colour or detail. They let
+              you test layout decisions with your client quickly and cheaply.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="fullwidth fullwidth-global dsgn-sitemaps">
+        <div
+          class="wrapper fullwidth__wrapper fullwidth-global__wrapper dsgn-sitemaps__wrapper"
+        >
+          <h2
+            class="fullwidth__title fullwidth-global__title dsgn-sitemaps__title"
+          >
+            What Is a Site Map?
+          </h2>
+          <p class="fullwidth-global__description dsgn-sitemaps__intro medium">
+            A site map is a diagram that shows every page of your website and
+            the relationships between them. Think of it as the blueprint of your
+            building — you wouldn't construct a house without one.
+          </p>
+
+          <!-- Illustrated site map diagram (pure SVG, no image needed) -->
+          <div
+            class="dsgn-sitemaps__diagram-wrap"
+            aria-label="Example site map diagram showing a home page with four child pages below it"
+          >
+            <svg
+              class="dsgn-sitemaps__diagram"
+              viewBox="0 0 760 300"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <!-- Home page box — centred at x=380 -->
+              <rect
+                x="300"
+                y="16"
+                width="160"
+                height="52"
+                rx="8"
+                fill="white"
+                fill-opacity="0.18"
+                stroke="white"
+                stroke-opacity="0.6"
+                stroke-width="1.5"
+              />
+              <text
+                x="380"
+                y="47"
+                text-anchor="middle"
+                font-family="'Source Sans 3', Arial, sans-serif"
+                font-size="15"
+                font-weight="700"
+                fill="white"
+              >
+                Home
+              </text>
+
+              <!-- Vertical stem down from Home -->
+              <line
+                x1="380"
+                y1="68"
+                x2="380"
+                y2="108"
+                stroke="white"
+                stroke-opacity="0.5"
+                stroke-width="1.5"
+              />
+              <!-- Horizontal bar spanning all four children (centres at 100, 280, 480, 660) -->
+              <line
+                x1="100"
+                y1="108"
+                x2="660"
+                y2="108"
+                stroke="white"
+                stroke-opacity="0.5"
+                stroke-width="1.5"
+              />
+
+              <!-- Vertical drops to each child -->
+              <line
+                x1="100"
+                y1="108"
+                x2="100"
+                y2="146"
+                stroke="white"
+                stroke-opacity="0.5"
+                stroke-width="1.5"
+              />
+              <line
+                x1="280"
+                y1="108"
+                x2="280"
+                y2="146"
+                stroke="white"
+                stroke-opacity="0.5"
+                stroke-width="1.5"
+              />
+              <line
+                x1="480"
+                y1="108"
+                x2="480"
+                y2="146"
+                stroke="white"
+                stroke-opacity="0.5"
+                stroke-width="1.5"
+              />
+              <line
+                x1="660"
+                y1="108"
+                x2="660"
+                y2="146"
+                stroke="white"
+                stroke-opacity="0.5"
+                stroke-width="1.5"
+              />
+
+              <!-- Child boxes — each 160px wide, centred on their drop lines, 20px gaps between -->
+              <!-- About: centre 100, x=20 -->
+              <rect
+                x="20"
+                y="146"
+                width="160"
+                height="52"
+                rx="8"
+                fill="white"
+                fill-opacity="0.12"
+                stroke="white"
+                stroke-opacity="0.45"
+                stroke-width="1.5"
+              />
+              <text
+                x="100"
+                y="177"
+                text-anchor="middle"
+                font-family="'Source Sans 3', Arial, sans-serif"
+                font-size="13"
+                font-weight="600"
+                fill="white"
+                fill-opacity="0.9"
+              >
+                About
+              </text>
+
+              <!-- Events: centre 280, x=200 -->
+              <rect
+                x="200"
+                y="146"
+                width="160"
+                height="52"
+                rx="8"
+                fill="white"
+                fill-opacity="0.12"
+                stroke="white"
+                stroke-opacity="0.45"
+                stroke-width="1.5"
+              />
+              <text
+                x="280"
+                y="177"
+                text-anchor="middle"
+                font-family="'Source Sans 3', Arial, sans-serif"
+                font-size="13"
+                font-weight="600"
+                fill="white"
+                fill-opacity="0.9"
+              >
+                Events
+              </text>
+
+              <!-- Tickets: centre 480, x=400 -->
+              <rect
+                x="400"
+                y="146"
+                width="160"
+                height="52"
+                rx="8"
+                fill="white"
+                fill-opacity="0.12"
+                stroke="white"
+                stroke-opacity="0.45"
+                stroke-width="1.5"
+              />
+              <text
+                x="480"
+                y="177"
+                text-anchor="middle"
+                font-family="'Source Sans 3', Arial, sans-serif"
+                font-size="13"
+                font-weight="600"
+                fill="white"
+                fill-opacity="0.9"
+              >
+                Tickets
+              </text>
+
+              <!-- Contact: centre 660, x=580 -->
+              <rect
+                x="580"
+                y="146"
+                width="160"
+                height="52"
+                rx="8"
+                fill="white"
+                fill-opacity="0.12"
+                stroke="white"
+                stroke-opacity="0.45"
+                stroke-width="1.5"
+              />
+              <text
+                x="660"
+                y="177"
+                text-anchor="middle"
+                font-family="'Source Sans 3', Arial, sans-serif"
+                font-size="13"
+                font-weight="600"
+                fill="white"
+                fill-opacity="0.9"
+              >
+                Contact
+              </text>
+
+              <!-- Grandchild from Events — dashed -->
+              <line
+                x1="280"
+                y1="198"
+                x2="280"
+                y2="228"
+                stroke="white"
+                stroke-opacity="0.35"
+                stroke-width="1.5"
+                stroke-dasharray="4 3"
+              />
+              <rect
+                x="200"
+                y="228"
+                width="160"
+                height="42"
+                rx="8"
+                fill="white"
+                fill-opacity="0.07"
+                stroke="white"
+                stroke-opacity="0.3"
+                stroke-width="1"
+                stroke-dasharray="4 3"
+              />
+              <text
+                x="280"
+                y="254"
+                text-anchor="middle"
+                font-family="'Source Sans 3', Arial, sans-serif"
+                font-size="12"
+                fill="white"
+                fill-opacity="0.6"
+              >
+                Event Detail
+              </text>
+
+              <!-- Grandchild from Tickets — dashed -->
+              <line
+                x1="480"
+                y1="198"
+                x2="480"
+                y2="228"
+                stroke="white"
+                stroke-opacity="0.35"
+                stroke-width="1.5"
+                stroke-dasharray="4 3"
+              />
+              <rect
+                x="400"
+                y="228"
+                width="160"
+                height="42"
+                rx="8"
+                fill="white"
+                fill-opacity="0.07"
+                stroke="white"
+                stroke-opacity="0.3"
+                stroke-width="1"
+                stroke-dasharray="4 3"
+              />
+              <text
+                x="480"
+                y="254"
+                text-anchor="middle"
+                font-family="'Source Sans 3', Arial, sans-serif"
+                font-size="12"
+                fill="white"
+                fill-opacity="0.6"
+              >
+                Checkout
+              </text>
+            </svg>
+          </div>
+
+          <!-- Key points as cards -->
+          <ul class="dsgn-sitemaps__cards">
+            <li class="dsgn-sitemaps__card">
+              <span class="dsgn-sitemaps__card-label">Start at the top</span>
+              <p class="dsgn-sitemaps__card-text">
+                Place your <strong>Home</strong> page at the root. Every other
+                page branches down from it.
+              </p>
+            </li>
+            <li class="dsgn-sitemaps__card">
+              <span class="dsgn-sitemaps__card-label">Boxes are pages</span>
+              <p class="dsgn-sitemaps__card-text">
+                Each box represents one page. Lines between them show the
+                navigation routes available to users.
+              </p>
+            </li>
+            <li class="dsgn-sitemaps__card">
+              <span class="dsgn-sitemaps__card-label">Dashed lines</span>
+              <p class="dsgn-sitemaps__card-text">
+                Use dashed connections for conditional or secondary pages — for
+                example, a checkout page only reachable after selecting a
+                ticket.
+              </p>
+            </li>
+            <li class="dsgn-sitemaps__card">
+              <span class="dsgn-sitemaps__card-label">Tools to use</span>
+              <p class="dsgn-sitemaps__card-text">
+                <strong>Coggle</strong>, <strong>draw.io</strong>, or even pen
+                and paper are all perfectly valid for this stage.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="dsgn-wireframes">
+        <div class="wrapper dsgn-wireframes__wrapper">
+          <!-- Text column -->
+          <div class="dsgn-wireframes__text">
+            <h2 class="dsgn-wireframes__title">Wireframes</h2>
+            <p class="dsgn-wireframes__lead medium">
+              A wireframe is a low-fidelity sketch of a single page — showing
+              where content, images, navigation, and interactive elements will
+              sit, without any styling.
+            </p>
+            <p class="dsgn-wireframes__body">
+              The deliberate lack of colour and detail forces both you and your
+              client to focus on <em>structure and function</em> rather than
+              aesthetics. You will produce one wireframe for each page of your
+              site, plus alternative layout ideas for key pages.
+            </p>
+            <ul
+              class="dsgn-wireframes__checklist"
+              aria-label="Wireframe requirements checklist"
+            >
+              <li class="dsgn-wireframes__check-item">
+                <span
+                  class="dsgn-wireframes__check-icon"
+                  aria-hidden="true"
+                ></span>
+                One wireframe per page of your site
+              </li>
+              <li class="dsgn-wireframes__check-item">
+                <span
+                  class="dsgn-wireframes__check-icon"
+                  aria-hidden="true"
+                ></span>
+                Show at least one alternative layout for a key page
+              </li>
+              <li class="dsgn-wireframes__check-item">
+                <span
+                  class="dsgn-wireframes__check-icon"
+                  aria-hidden="true"
+                ></span>
+                Include a mobile/tablet version for each design
+              </li>
+              <li class="dsgn-wireframes__check-item">
+                <span
+                  class="dsgn-wireframes__check-icon"
+                  aria-hidden="true"
+                ></span>
+                Label every element — don't leave anything unexplained
+              </li>
+              <li class="dsgn-wireframes__check-item">
+                <span
+                  class="dsgn-wireframes__check-icon"
+                  aria-hidden="true"
+                ></span>
+                Review your wireframes with at least two others before building
+              </li>
+            </ul>
+          </div>
+
+          <!-- Illustrated wireframe mock -->
+          <div class="dsgn-wireframes__visual" aria-hidden="true">
+            <svg
+              class="dsgn-wireframes__svg"
+              viewBox="0 0 360 460"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <!-- Page outline -->
+              <rect
+                x="1"
+                y="1"
+                width="358"
+                height="458"
+                rx="8"
+                fill="hsl(232,58%,55%,0.04)"
+                stroke="hsl(232,58%,55%)"
+                stroke-opacity="0.25"
+                stroke-width="1.5"
+              />
+
+              <!-- Nav bar -->
+              <rect
+                x="1"
+                y="1"
+                width="358"
+                height="40"
+                rx="8"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.08"
+              />
+              <rect
+                x="16"
+                y="14"
+                width="44"
+                height="12"
+                rx="3"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.3"
+              />
+              <rect
+                x="200"
+                y="16"
+                width="30"
+                height="8"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.2"
+              />
+              <rect
+                x="240"
+                y="16"
+                width="30"
+                height="8"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.2"
+              />
+              <rect
+                x="280"
+                y="16"
+                width="30"
+                height="8"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.2"
+              />
+              <rect
+                x="320"
+                y="13"
+                width="28"
+                height="14"
+                rx="7"
+                fill="hsl(180,100%,42%)"
+                fill-opacity="0.4"
+              />
+
+              <!-- Hero block -->
+              <rect
+                x="16"
+                y="56"
+                width="220"
+                height="13"
+                rx="3"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.35"
+              />
+              <rect
+                x="16"
+                y="75"
+                width="180"
+                height="7"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.15"
+              />
+              <rect
+                x="16"
+                y="88"
+                width="190"
+                height="7"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.15"
+              />
+              <rect
+                x="16"
+                y="101"
+                width="160"
+                height="7"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.15"
+              />
+              <rect
+                x="16"
+                y="118"
+                width="56"
+                height="20"
+                rx="10"
+                fill="none"
+                stroke="hsl(180,100%,42%)"
+                stroke-width="1.5"
+              />
+              <rect
+                x="82"
+                y="118"
+                width="56"
+                height="20"
+                rx="10"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.15"
+              />
+              <!-- Image placeholder right of hero -->
+              <rect
+                x="254"
+                y="52"
+                width="90"
+                height="96"
+                rx="5"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.06"
+                stroke="hsl(232,58%,55%)"
+                stroke-opacity="0.2"
+                stroke-width="1"
+                stroke-dasharray="4 3"
+              />
+              <line
+                x1="254"
+                y1="52"
+                x2="344"
+                y2="148"
+                stroke="hsl(232,58%,55%)"
+                stroke-opacity="0.1"
+                stroke-width="1"
+              />
+              <line
+                x1="344"
+                y1="52"
+                x2="254"
+                y2="148"
+                stroke="hsl(232,58%,55%)"
+                stroke-opacity="0.1"
+                stroke-width="1"
+              />
+              <text
+                x="299"
+                y="105"
+                text-anchor="middle"
+                font-size="9"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.4"
+              >
+                image
+              </text>
+
+              <!-- Divider label -->
+              <line
+                x1="16"
+                y1="164"
+                x2="344"
+                y2="164"
+                stroke="hsl(232,58%,55%)"
+                stroke-opacity="0.15"
+                stroke-width="1"
+                stroke-dasharray="4 3"
+              />
+              <text
+                x="16"
+                y="178"
+                font-size="9"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.5"
+                font-family="'Source Sans 3', Arial, sans-serif"
+              >
+                FEATURES SECTION
+              </text>
+
+              <!-- Three feature cards -->
+              <rect
+                x="16"
+                y="186"
+                width="98"
+                height="78"
+                rx="5"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.06"
+                stroke="hsl(232,58%,55%)"
+                stroke-opacity="0.2"
+                stroke-width="1"
+              />
+              <rect
+                x="131"
+                y="186"
+                width="98"
+                height="78"
+                rx="5"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.06"
+                stroke="hsl(232,58%,55%)"
+                stroke-opacity="0.2"
+                stroke-width="1"
+              />
+              <rect
+                x="246"
+                y="186"
+                width="98"
+                height="78"
+                rx="5"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.06"
+                stroke="hsl(232,58%,55%)"
+                stroke-opacity="0.2"
+                stroke-width="1"
+              />
+              <!-- Card content lines -->
+              <rect
+                x="26"
+                y="200"
+                width="28"
+                height="8"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.2"
+              />
+              <rect
+                x="26"
+                y="214"
+                width="70"
+                height="5"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.12"
+              />
+              <rect
+                x="26"
+                y="224"
+                width="60"
+                height="5"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.12"
+              />
+              <rect
+                x="141"
+                y="200"
+                width="28"
+                height="8"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.2"
+              />
+              <rect
+                x="141"
+                y="214"
+                width="70"
+                height="5"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.12"
+              />
+              <rect
+                x="141"
+                y="224"
+                width="60"
+                height="5"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.12"
+              />
+              <rect
+                x="256"
+                y="200"
+                width="28"
+                height="8"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.2"
+              />
+              <rect
+                x="256"
+                y="214"
+                width="70"
+                height="5"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.12"
+              />
+              <rect
+                x="256"
+                y="224"
+                width="60"
+                height="5"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.12"
+              />
+
+              <!-- Divider label -->
+              <line
+                x1="16"
+                y1="280"
+                x2="344"
+                y2="280"
+                stroke="hsl(232,58%,55%)"
+                stroke-opacity="0.15"
+                stroke-width="1"
+                stroke-dasharray="4 3"
+              />
+              <text
+                x="16"
+                y="294"
+                font-size="9"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.5"
+                font-family="'Source Sans 3', Arial, sans-serif"
+              >
+                FULL-WIDTH SECTION
+              </text>
+              <rect
+                x="16"
+                y="302"
+                width="328"
+                height="60"
+                rx="5"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.08"
+                stroke="hsl(232,58%,55%)"
+                stroke-opacity="0.2"
+                stroke-width="1"
+              />
+              <rect
+                x="100"
+                y="316"
+                width="160"
+                height="11"
+                rx="3"
+                fill="white"
+                fill-opacity="0.3"
+              />
+              <rect
+                x="120"
+                y="333"
+                width="120"
+                height="7"
+                rx="2"
+                fill="white"
+                fill-opacity="0.15"
+              />
+
+              <!-- Footer -->
+              <line
+                x1="16"
+                y1="378"
+                x2="344"
+                y2="378"
+                stroke="hsl(232,58%,55%)"
+                stroke-opacity="0.15"
+                stroke-width="1"
+                stroke-dasharray="4 3"
+              />
+              <text
+                x="16"
+                y="392"
+                font-size="9"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.5"
+                font-family="'Source Sans 3', Arial, sans-serif"
+              >
+                FOOTER
+              </text>
+              <rect
+                x="16"
+                y="400"
+                width="70"
+                height="8"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.15"
+              />
+              <rect
+                x="100"
+                y="400"
+                width="50"
+                height="8"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.1"
+              />
+              <rect
+                x="165"
+                y="400"
+                width="50"
+                height="8"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.1"
+              />
+              <rect
+                x="230"
+                y="400"
+                width="50"
+                height="8"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.1"
+              />
+              <rect
+                x="295"
+                y="400"
+                width="50"
+                height="8"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.1"
+              />
+              <rect
+                x="16"
+                y="418"
+                width="45"
+                height="5"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.08"
+              />
+              <rect
+                x="16"
+                y="429"
+                width="45"
+                height="5"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.08"
+              />
+              <rect
+                x="16"
+                y="440"
+                width="45"
+                height="5"
+                rx="2"
+                fill="hsl(232,58%,55%)"
+                fill-opacity="0.08"
+              />
+
+              <!-- Annotation lines -->
+              <line
+                x1="350"
+                y1="21"
+                x2="358"
+                y2="21"
+                stroke="hsl(180,100%,42%)"
+                stroke-opacity="0.6"
+                stroke-width="1"
+              />
+              <text
+                x="358"
+                y="25"
+                font-size="8"
+                fill="hsl(180,100%,42%)"
+                fill-opacity="0.7"
+                font-family="'Source Sans 3', Arial, sans-serif"
+              >
+                nav
+              </text>
+              <line
+                x1="350"
+                y1="100"
+                x2="358"
+                y2="100"
+                stroke="hsl(180,100%,42%)"
+                stroke-opacity="0.6"
+                stroke-width="1"
+              />
+              <text
+                x="358"
+                y="104"
+                font-size="8"
+                fill="hsl(180,100%,42%)"
+                fill-opacity="0.7"
+                font-family="'Source Sans 3', Arial, sans-serif"
+              >
+                hero
+              </text>
+            </svg>
+            <p class="dsgn-wireframes__caption">
+              Example wireframe — desktop layout, annotated
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="fw-cta fullwidth-global dsgn-principles">
+        <div
+          class="wrapper fw-cta__wrapper fullwidth-global__wrapper dsgn-principles__wrapper"
+        >
+          <h2
+            class="fw-cta__title fullwidth-global__title dsgn-principles__title"
+          >
+            Core Design Principles
+          </h2>
+          <p
+            class="fw-cta__description fullwidth-global__description dsgn-principles__intro"
+          >
+            Every design decision you make should serve at least one of these
+            principles. Keep them visible while you work.
+          </p>
+          <ul class="dsgn-principles__grid" aria-label="Core design principles">
+            <li class="dsgn-principles__card">
+              <span class="dsgn-principles__card-label">Usability</span>
+              <p class="dsgn-principles__card-text">
+                Can users find what they need quickly and without confusion?
+              </p>
+            </li>
+            <li class="dsgn-principles__card">
+              <span class="dsgn-principles__card-label">Consistency</span>
+              <p class="dsgn-principles__card-text">
+                Do colours, fonts, spacing, and navigation stay the same across
+                every page?
+              </p>
+            </li>
+            <li class="dsgn-principles__card">
+              <span class="dsgn-principles__card-label">Accessibility</span>
+              <p class="dsgn-principles__card-text">
+                Can all users interact with your site, including those using
+                assistive technology?
+              </p>
+            </li>
+            <li class="dsgn-principles__card">
+              <span class="dsgn-principles__card-label">Clarity</span>
+              <p class="dsgn-principles__card-text">
+                Is the purpose of each page and element immediately obvious to a
+                first-time visitor?
+              </p>
+            </li>
+            <li class="dsgn-principles__card">
+              <span class="dsgn-principles__card-label">Hierarchy</span>
+              <p class="dsgn-principles__card-text">
+                Does your use of size, weight, and spacing guide the eye to the
+                most important content first?
+              </p>
+            </li>
+            <li class="dsgn-principles__card">
+              <span class="dsgn-principles__card-label">Responsiveness</span>
+              <p class="dsgn-principles__card-text">
+                Does your layout adapt gracefully across mobile, tablet, and
+                desktop viewports?
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="dsgn-tools">
+        <h2 class="visually-hidden">Tools for the design stage</h2>
+        <div class="wrapper dsgn-tools__wrapper">
+          <div class="dsgn-tools__intro">
+            <h2 class="dsgn-tools__heading">Recommended Tools</h2>
+            <p class="dsgn-tools__lead">
+              You don't need expensive software to complete the design stage.
+              These free tools cover everything from mind-mapping your site
+              structure through to full-colour mockups.
+            </p>
+          </div>
+
+          <div class="dsgn-tools__grid">
+            <article class="dsgn-tools__card">
+              <div class="dsgn-tools__card-header">
+                <span class="dsgn-tools__card-tag">Site Maps</span>
+              </div>
+              <h3 class="dsgn-tools__card-name">Coggle</h3>
+              <p class="dsgn-tools__card-desc">
+                A simple, free mind-mapping tool that works perfectly for
+                creating clear site maps. Drag nodes, add connections, and
+                export your diagram as an image.
+              </p>
+              <a
+                href="https://coggle.it"
+                class="dsgn-tools__card-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Visit Coggle →</a
+              >
+            </article>
+
+            <article class="dsgn-tools__card">
+              <div class="dsgn-tools__card-header">
+                <span class="dsgn-tools__card-tag">Wireframing</span>
+              </div>
+              <h3 class="dsgn-tools__card-name">Figma</h3>
+              <p class="dsgn-tools__card-desc">
+                The industry-standard design tool. The free tier is more than
+                enough to produce wireframes, mockups, and clickable prototypes.
+                Runs entirely in the browser.
+              </p>
+              <a
+                href="https://www.figma.com"
+                class="dsgn-tools__card-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Visit Figma →</a
+              >
+            </article>
+
+            <article class="dsgn-tools__card">
+              <div class="dsgn-tools__card-header">
+                <span class="dsgn-tools__card-tag">Wireframing</span>
+              </div>
+              <h3 class="dsgn-tools__card-name">draw.io</h3>
+              <p class="dsgn-tools__card-desc">
+                A free, open-source diagramming tool ideal for both site maps
+                and wireframes. No account needed — just open and draw. Exports
+                to PNG, SVG, and PDF.
+              </p>
+              <a
+                href="https://app.diagrams.net"
+                class="dsgn-tools__card-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Visit draw.io →</a
+              >
+            </article>
+
+            <article class="dsgn-tools__card">
+              <div class="dsgn-tools__card-header">
+                <span class="dsgn-tools__card-tag">Colour</span>
+              </div>
+              <h3 class="dsgn-tools__card-name">Adobe Colour</h3>
+              <p class="dsgn-tools__card-desc">
+                Build and test colour palettes using the colour wheel. Check
+                contrast ratios to ensure your scheme meets accessibility
+                standards before you start building.
+              </p>
+              <a
+                href="https://color.adobe.com/create/color-wheel"
+                class="dsgn-tools__card-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Visit Adobe Colour →</a
+              >
+            </article>
+
+            <article class="dsgn-tools__card">
+              <div class="dsgn-tools__card-header">
+                <span class="dsgn-tools__card-tag">Typography</span>
+              </div>
+              <h3 class="dsgn-tools__card-name">Google Fonts</h3>
+              <p class="dsgn-tools__card-desc">
+                Browse hundreds of free, open-source typefaces. Filter by
+                category — serif, sans-serif, monospace — and preview your
+                choices before committing to them in your design.
+              </p>
+              <a
+                href="https://fonts.google.com"
+                class="dsgn-tools__card-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Visit Google Fonts →</a
+              >
+            </article>
+
+            <article class="dsgn-tools__card">
+              <div class="dsgn-tools__card-header">
+                <span class="dsgn-tools__card-tag">Inspiration</span>
+              </div>
+              <h3 class="dsgn-tools__card-name">Dribbble</h3>
+              <p class="dsgn-tools__card-desc">
+                A showcase of professional design work. Use it for inspiration
+                and to research how real websites handle layout, hierarchy, and
+                visual style — not to copy, but to analyse and learn from.
+              </p>
+              <a
+                href="https://dribbble.com"
+                class="dsgn-tools__card-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Visit Dribbble →</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="fw-cta fullwidth-global">
+        <div class="wrapper fw-cta__wrapper fullwidth-global__wrapper">
+          <h2 class="fw-cta__title fullwidth-global__title">
+            Design it once. Build it right.
+          </h2>
+          <p class="fw-cta__description fullwidth-global__description large">
+            Every hour spent planning saves three hours of rework in the code.
+            Get your design signed off before you open your text editor.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <h2 class="visually-hidden">Footer</h2>
+
+      <div class="wrapper footer__wrapper">
+        <div class="footer__top">
+          <a href="/" class="footer__homelink hover-fade">
+            <img
+              src="/img/P3Web-dark.svg"
+              alt="P3Web homepage"
+              class="footer__logo"
+              width="128"
+              height="36"
+            />
+          </a>
+          <p class="footer__copyright">© 2026 Paul Davies</p>
+        </div>
+
+        <div class="footer__column">
+          <h3 class="footer__title">w3schools</h3>
+          <ul class="footer__links">
+            <li class="footer__item">
+              <a
+                href="https://www.w3schools.com/html/default.asp"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >HTML</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                href="https://www.w3schools.com/css/default.asp"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >CSS</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                href="https://www.w3schools.com/js/default.asp"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >JavaScript</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h3 class="footer__title">Support</h3>
+          <ul class="footer__links">
+            <li class="footer__item">
+              <a
+                href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >CSS Flexbox Guide</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                href="https://css-tricks.com/layoutit-grid-learning-css-grid-visually-with-a-generator/"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >CSS Grid Guide</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                href="https://gwfh.mranftl.com/fonts"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Web Fonts Helper</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h3 class="footer__title">Follow</h3>
+          <ul class="footer__links">
+            <li class="footer__item">
+              <a href="" class="footer__link">
+                <svg
+                  class="footer__social-svg"
+                  width="18"
+                  height="15"
+                  viewBox="0 0 18 15"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <title>Twitter</title>
+                  <path
+                    class="footer__social-path"
+                    d="M16.15 3.73782C16.161 3.90199 16.161 4.06617 16.161 4.23034C16.1711 5.64805 15.9064 7.05367 15.3823 8.36548C14.8582 9.67728 14.0852 10.8691 13.1082 11.8716C12.1311 12.8741 10.9696 13.6673 9.69111 14.205C8.41262 14.7428 7.0427 15.0144 5.661 15.004C3.65353 15.0073 1.68781 14.4159 0 13.3007C0.295849 13.3343 0.593357 13.35 0.891 13.3479C2.55139 13.3523 4.1648 12.7826 5.471 11.7308C4.70146 11.7158 3.95566 11.4549 3.33746 10.9844C2.71925 10.514 2.25942 9.85741 2.022 9.10618C2.25356 9.14375 2.48756 9.1633 2.722 9.16467C3.04967 9.1636 3.37591 9.12016 3.693 9.03538C2.85688 8.86273 2.10486 8.39823 1.56485 7.72087C1.02484 7.04351 0.730185 6.19512 0.731 5.32001V5.27282C1.24256 5.56603 1.81446 5.73093 2.4 5.75404C1.61708 5.21812 1.06298 4.39587 0.850752 3.45506C0.638529 2.51426 0.784186 1.52582 1.258 0.691448C2.1847 1.86169 3.34078 2.81899 4.65125 3.5013C5.96173 4.1836 7.39735 4.57566 8.865 4.65205C8.80593 4.36698 8.77544 4.07646 8.774 3.78502C8.77483 3.02581 8.9979 2.28436 9.41431 1.65678C9.83072 1.0292 10.4213 0.544445 11.1094 0.265342C11.7975 -0.0137609 12.5515 -0.0743375 13.2735 0.091469C13.9956 0.257275 14.6525 0.641819 15.159 1.19525C15.985 1.03191 16.7772 0.72257 17.5 0.281022C17.2249 1.15578 16.6482 1.89749 15.878 2.36701C16.6098 2.28116 17.325 2.08369 18 1.78113C17.495 2.53547 16.8695 3.19698 16.15 3.73782Z"
+                  />
+                </svg>
+                Twitter
+              </a>
+            </li>
+            <li class="footer__item">
+              <a href="" class="footer__link">
+                <svg
+                  class="footer__social-svg"
+                  width="18"
+                  height="13"
+                  viewBox="0 0 18 13"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <title>YouTube</title>
+                  <path
+                    class="footer__social-path"
+                    d="M17.6231 1.9839C17.5211 1.60129 17.3205 1.25214 17.0413 0.971361C16.7621 0.690583 16.4141 0.488007 16.0321 0.383898C13.6987 0.102738 11.3492 -0.0242012 8.9991 0.00390058C6.64931 -0.0244889 4.30022 0.102117 1.9671 0.382898C1.58506 0.487007 1.23705 0.689576 0.957851 0.970354C0.678652 1.25113 0.47805 1.60028 0.376098 1.9829C-0.125366 4.86827 -0.125366 7.81852 0.376098 10.7039C0.47818 11.0839 0.679076 11.4301 0.958355 11.7073C1.23763 11.9844 1.58533 12.1827 1.9661 12.2819C4.29922 12.5627 6.64831 12.6893 8.9981 12.6609C11.3479 12.6893 13.697 12.5627 16.0301 12.2819C16.4114 12.1832 16.7597 11.9851 17.0396 11.7079C17.3194 11.4307 17.5208 11.0843 17.6231 10.7039C18.1246 7.81853 18.1246 4.86827 17.6231 1.9829V1.9839ZM7.1581 9.0209V3.6689L11.8581 6.3449L7.1581 9.0209Z"
+                  />
+                </svg>
+                YouTube
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h3 class="footer__title">Resources</h3>
+          <ul class="footer__links">
+            <li class="footer__item">
+              <a
+                href="https://www.accessibility-developer-guide.com/"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Accessibility Guide</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                href="https://coolors.co/contrast-checker/000000-ea0c0c"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Colour Contrast Checker</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                href="https://color.adobe.com/create/color-wheel"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Colour Wheel</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                href="https://app.netlify.com/"
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Publish Your Site</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.querySelectorAll('.topnav__dropdown-trigger').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const expanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!expanded));
+        });
+        btn
+          .closest('.topnav__item--has-dropdown')
+          .addEventListener('focusout', (e) => {
+            if (
+              !btn
+                .closest('.topnav__item--has-dropdown')
+                .contains(e.relatedTarget)
+            ) {
+              btn.setAttribute('aria-expanded', 'false');
+            }
+          });
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          document
+            .querySelectorAll('.topnav__dropdown-trigger')
+            .forEach((btn) => btn.setAttribute('aria-expanded', 'false'));
+        }
+      });
+    </script>
+  </body>
+</html>
